@@ -1,2 +1,0 @@
-# TIL-Tanzania-Clean-Water
-
